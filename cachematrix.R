@@ -15,7 +15,7 @@ cacheSolve <- function(x, ...) {
   inverse <- x$getinverse()
   if(!is.null(inverse)) {
     message("getting cached data")
-    return(inv)
+    return(inverse)
   }
   data <- x$get()
   inv <- solve(data, ...)
